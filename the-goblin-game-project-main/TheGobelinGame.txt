@@ -1,0 +1,10 @@
+THE GOBLIN GAME
+
+Membres du groupe : Dan METAIS, Louis MYOUX, Laszlo HELLY, Diego LADGE, Antoine GOT
+
+The Goblin Game est un rogue-lite d'action inspiré du jeu brotato où le joueur doit survivre à des vagues d'ennemis pour progresser. Le jeu propose un mode Histoire de 50 niveaux à
+travers 5 mondes thématiques avec des boss spécifiques, et un mode Infini pour le défi. Le gameplay repose sur l'évolution de 21 armes aux effets variés 
+(saignement, onde de choc) et un arbre de compétences permanent permettant d'améliorer les statistiques du héros (santé, dégâts, vitesse) grâce au score et 
+à l'argent accumulés.
+
+le code a été fait en python avec la bibliothèque pygame

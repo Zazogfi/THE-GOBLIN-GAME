@@ -1,0 +1,5 @@
+pygame — pour la fenêtre, les graphismes, les événements, le son, etc. 
+ random — pour les tirages aléatoires (spawn d'ennemis, boosts, etc.) 
+ os — pour la gestion des chemins de fichiers 
+ math — pour les calculs trigonométriques (cônes d'attaque, distances, etc.) 
+  collections.deque — pour les files de particules et de dégâts flottants
